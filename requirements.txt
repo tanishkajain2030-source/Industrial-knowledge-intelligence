@@ -1,0 +1,6 @@
+pdfplumber
+pytesseract
+Pillow
+openpyxl
+networkx
+scikit-learn

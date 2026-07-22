@@ -1,0 +1,100 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "filename": "ML-PUMP4-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "equipment_tags": "Pump-4",
+    "text": "Maintenance Log: Pump-4 (Feed Water Pump, Unit 2)\nDocument ID: ML-PUMP4-2026 | Location: Process Area B | Log Period: Jan-Jun 2026\nEntry 1 - 14 Jan 2026\nTechnician: R. Verma. Routine inspection of Pump-4 performed as part of monthly PM schedule. Vibration\nreadings within normal range (2.1 mm/s). Seal area showed minor weeping, logged for monitoring. No action\ntaken; re-check scheduled for next visit.\nEntry 2 - 19 Feb 2026\nTechnician: R. Verma. Seal weeping on Pump-4 increased. Mechanical seal replaced (Part No. MS-2201).\nPump realigned using laser alignment tool. Downtime: 3.5 hours. Root cause noted as seal wear consistent\nwith normal operating hours (approx. 14,000 hrs since last replacement).\nEntry 3 - 08 Mar 2026\nTechnician: A. Iyer. Unscheduled callout \u2014 operator reported unusual noise from Pump-4 during night shift\nchangeover (11 PM shift handover). Inspection found a loose foundation bolt on the motor mounting. Bolt\ntorqued to spec. Noted for RCA: this is the second loose-bolt incident traced to the night shift changeover\nwindow in the last quarter.\nEntry 4 - 22 Apr 2026\nTechnician: R. Verma. Scheduled bearing lubrication performed. Bearing temperature logged at 58\u00b0C, within\nacceptable range (max 70\u00b0C per OEM manual). No anomalies found.\nEntry 5 - 30 May 2026\nTechnician: A. Iyer. Pump-4 tripped on high vibration alarm during a hot work permit activity being carried out\non an adjacent line (Permit No. HWP-0442). Investigation found no direct mechanical fault; suspected the trip\nwas triggered by transient vibration from welding on the adjacent structural support. Flagged for review \u2014 hot\nwork near Pump-4 foundation should be coordinated with process team before permit approval."
+  },
+  {
+    "doc_id": "DOC-002",
+    "filename": "ML-COMP2-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "equipment_tags": "Compressor-2",
+    "text": "Maintenance Log: Compressor-2 (Instrument Air\nCompressor)\nDocument ID: ML-COMP2-2026 | Location: Utility Block | Log Period: Jan-Jun 2026\nEntry 1 - 10 Jan 2026\nTechnician: S. Nair. Routine filter change on Compressor-2. Air quality test passed. Discharge pressure\nstable at 7.2 bar. No abnormalities.\nEntry 2 - 25 Feb 2026\nTechnician: S. Nair. Compressor-2 discharge temperature trending upward over last three checks (72\u00b0C to\n79\u00b0C to 85\u00b0C). Cooling fan inspected \u2014 found partially blocked with dust. Cleaned and reassembled.\nRecommend increasing cleaning frequency during summer months.\nEntry 3 - 12 Apr 2026\nTechnician: V. Rao. Unplanned shutdown of Compressor-2 due to high discharge temperature trip. Root\ncause: cooling fan motor bearing failure. Motor replaced. Downtime: 6 hours, impacted instrument air supply\nto Boiler-1 control valves during the outage."
+  },
+  {
+    "doc_id": "DOC-003",
+    "filename": "ML-BOILER1-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "equipment_tags": "Boiler-1",
+    "text": "Maintenance Log: Boiler-1 (Package Steam Boiler)\nDocument ID: ML-BOILER1-2026 | Location: Boiler House | Log Period: Jan-Jun 2026\nEntry 1 - 05 Jan 2026\nTechnician: M. Khan. Annual internal inspection of Boiler-1 conducted alongside statutory inspector. Minor\nscale deposits found on tube surfaces, within acceptable limits per inspection checklist. Blowdown valve\nfunction verified.\nEntry 2 - 18 Mar 2026\nTechnician: M. Khan. Confined space entry performed inside Boiler-1 drum for tube inspection under Permit\nNo. CSE-0117. Gas testing completed prior to entry; oxygen and combustible gas levels normal. Entry\nsupervised, no issues found.\nEntry 3 - 30 May 2026\nTechnician: M. Khan. Instrument air supply interruption (linked to Compressor-2 outage) caused Boiler-1\ncontrol valves to fail to safe position, resulting in a controlled shutdown. No damage to boiler. Restarted after\nair supply restored. Flagged as a cross-system dependency worth reviewing for redundancy."
+  },
+  {
+    "doc_id": "DOC-004",
+    "filename": "ML-CONV7-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "equipment_tags": "Conveyor-7",
+    "text": "Maintenance Log: Conveyor-7 (Raw Material Feed\nConveyor)\nDocument ID: ML-CONV7-2026 | Location: Raw Material Handling Area | Log Period: Jan-Jun 2026\nEntry 1 - 20 Jan 2026\nTechnician: P. Desai. Belt tracking adjustment on Conveyor-7. Minor edge wear noted, within tolerance.\nGuarding inspected and confirmed intact.\nEntry 2 - 15 Apr 2026\nTechnician: P. Desai. Conveyor-7 motor overload trip during night shift. Investigation found material buildup at\nthe transfer chute causing increased load. Chute cleared, motor reset. Second such trip this quarter during\nnight shift operation \u2014 recommend review of night shift loading practices."
+  },
+  {
+    "doc_id": "DOC-005",
+    "filename": "SOP-CSE-001.pdf",
+    "doc_type": "SOP",
+    "equipment_tags": "Boiler-1",
+    "text": "Standard Operating Procedure: Confined Space Entry\nDocument ID: SOP-CSE-001 | Rev 3 | Applicable Equipment: Boiler-1, Storage Vessels, Pits\n1. Purpose\nThis procedure defines the mandatory steps for safe entry into confined spaces including Boiler-1 drum,\nstorage vessels, and below-grade pits, to prevent asphyxiation, gas exposure, and entrapment incidents.\n2. Pre-Entry Requirements\nA valid Confined Space Entry (CSE) permit must be issued by the Area Safety Officer before any entry.\nAtmospheric testing for oxygen level, combustible gas, and toxic gas concentration must be completed and\nlogged no more than 30 minutes before entry. Continuous gas monitoring is required for entries expected to\nexceed 60 minutes.\n3. Coordination with Concurrent Activities\nNo hot work permit shall be active within 15 metres of a confined space entry point while entry is in progress,\nunless a documented risk assessment confirms isolation of ignition sources. The permit issuing authority must\ncross-check active permits in the area before approval.\n4. Entry and Supervision\nA dedicated attendant must remain at the entry point at all times personnel are inside. Communication with\nthe entrant must be maintained continuously. In the event of any gas alarm, entrants must evacuate\nimmediately and the space must be re-tested before re-entry.\n5. Emergency Response\nRescue equipment appropriate to the confined space must be staged at the entry point before entry begins.\nAttendants shall not enter the space to attempt rescue; the designated rescue team must be summoned per\nthe site emergency response plan."
+  },
+  {
+    "doc_id": "DOC-006",
+    "filename": "SOP-HWP-002.pdf",
+    "doc_type": "SOP",
+    "equipment_tags": "Pump-4",
+    "text": "Standard Operating Procedure: Hot Work Permit\nIssuance\nDocument ID: SOP-HWP-002 | Rev 2 | Applicable Areas: All Process and Utility Areas\n1. Purpose\nThis procedure governs the issuance and control of hot work permits for welding, cutting, grinding, and other\nspark or flame-producing activities across plant areas.\n2. Permit Conditions\nBefore issuing a hot work permit, the issuing authority must verify there is no active gas accumulation risk in\nthe vicinity, confirmed by a gas test where the work location is within 30 metres of process equipment\nhandling flammable or hazardous gases.\n3. Restrictions Near Rotating and Vibrating Equipment\nHot work permits issued near rotating equipment foundations (pumps, compressors) must be coordinated with\nthe process control team, as induced vibration from welding activity has been observed to trigger\nvibration-based trip alarms on nearby equipment.\n4. Permit Validity and Closure\nHot work permits are valid for a single shift only and must be formally closed at shift end, with the work area\ninspected for smouldering material or residual heat before closure."
+  },
+  {
+    "doc_id": "DOC-007",
+    "filename": "SOP-PMP-003.pdf",
+    "doc_type": "SOP",
+    "equipment_tags": "Pump-4",
+    "text": "Standard Operating Procedure: Pump Maintenance\nLockout-Tagout\nDocument ID: SOP-PMP-003 | Rev 4 | Applicable Equipment: Pump-4 and similar rotating equipment\n1. Purpose\nThis procedure defines lockout-tagout (LOTO) requirements for maintenance activity on rotating pump\nequipment such as Pump-4, to prevent unexpected start-up during servicing.\n2. Isolation Requirements\nBefore any seal, bearing, or coupling work, the pump motor must be electrically isolated at the local isolator\nand the main breaker, with a personal lock and tag applied by the technician performing the work.\n3. Verification\nIsolation must be verified by attempting a start at the local control station before work begins. Foundation bolts\nand mounting hardware must be checked for tightness as part of every seal replacement or bearing service,\nper manufacturer torque specifications.\n4. Alignment\nFollowing any seal or bearing replacement, laser shaft alignment must be performed and results logged in the\nmaintenance record before the pump is returned to service."
+  },
+  {
+    "doc_id": "DOC-008",
+    "filename": "IR-PUMP4-Q1-2026.pdf",
+    "doc_type": "Inspection Report",
+    "equipment_tags": "Pump-4",
+    "text": "Inspection Report: Pump-4\nDocument ID: IR-PUMP4-Q1-2026 | Inspector: K. Bose | Date: 28 Mar 2026\nFindings\nFoundation bolts checked and found within torque specification at time of inspection. Seal condition\nsatisfactory following February replacement. Vibration signature normal. Note: maintenance history shows two\nprior loose-bolt findings linked to night shift changeover periods; recommend investigating whether\nchangeover procedures affect equipment checks in this timeframe.\nRecommendation\nNo immediate corrective action required. Recommend adding foundation bolt torque check to the night shift\nchangeover checklist as a preventive measure."
+  },
+  {
+    "doc_id": "DOC-009",
+    "filename": "IR-COMP2-Q1-2026.pdf",
+    "doc_type": "Inspection Report",
+    "equipment_tags": "Compressor-2",
+    "text": "Inspection Report: Compressor-2\nDocument ID: IR-COMP2-Q1-2026 | Inspector: K. Bose | Date: 30 Mar 2026\nFindings\nDischarge temperature trend reviewed against maintenance log; cooling fan cleaning appears effective in\nshort term but temperature crept upward again over six weeks, suggesting dust accumulation rate exceeds\ncurrent cleaning interval, particularly during warmer months.\nRecommendation\nRecommend revising preventive maintenance schedule to increase cooling fan cleaning frequency from\nquarterly to monthly during March-June period."
+  },
+  {
+    "doc_id": "DOC-010",
+    "filename": "IR-BOILER1-Q1-2026.pdf",
+    "doc_type": "Inspection Report",
+    "equipment_tags": "Boiler-1",
+    "text": "Inspection Report: Boiler-1\nDocument ID: IR-BOILER1-Q1-2026 | Inspector: K. Bose | Date: 02 Apr 2026\nFindings\nInternal tube surfaces inspected; scale deposits within acceptable limits per plant checklist and consistent with\nstatutory inspection findings from January. Confined space entry procedure was followed correctly during\nMarch tube inspection with valid gas testing on record.\nRecommendation\nContinue current inspection interval. Recommend reviewing instrument air supply redundancy given the May\nshutdown linked to Compressor-2 outage, to reduce Boiler-1's dependency on a single air compressor."
+  },
+  {
+    "doc_id": "DOC-011",
+    "filename": "PSS-104-Confined-Space.pdf",
+    "doc_type": "Regulation/Standard",
+    "equipment_tags": "Boiler-1",
+    "text": "Plant Safety Standard PSS-104: Confined Space\nOperations\nInternal Standard | Aligned with National Industrial Safety Guidelines | Rev 5\nScope\nThis standard applies to all confined space entries across facility boundaries, including vessels, boilers, pits,\nand enclosed process equipment such as Boiler-1.\nRequirement 4.2 - Concurrent Hazardous Work\nNo hot work shall be permitted within a defined exclusion radius of an active confined space entry unless a\ndocumented joint risk assessment has been completed and countersigned by both permit-issuing authorities.\nRequirement 6.1 - Atmospheric Monitoring\nContinuous gas monitoring is mandatory for any confined space entry exceeding sixty minutes in duration,\nwith monitoring equipment calibrated within the preceding thirty days.\nRequirement 8.3 - Recordkeeping\nAll confined space entry permits, gas test records, and attendant logs must be retained for a minimum of five\nyears and made available for statutory inspection on request."
+  },
+  {
+    "doc_id": "DOC-012",
+    "filename": "PSS-211-Rotating-Equipment.pdf",
+    "doc_type": "Regulation/Standard",
+    "equipment_tags": "Pump-4,Compressor-2",
+    "text": "Plant Safety Standard PSS-211: Rotating Equipment\nSafety\nInternal Standard | Aligned with National Industrial Safety Guidelines | Rev 3\nScope\nThis standard applies to pumps, compressors, and other rotating equipment including Pump-4 and\nCompressor-2.\nRequirement 3.4 - Isolation Before Maintenance\nAll rotating equipment must be electrically isolated and mechanically verified as de-energised before any\nmaintenance work involving seals, bearings, or couplings, in accordance with the site lockout-tagout\nprocedure.\nRequirement 5.2 - Foundation Integrity\nFoundation bolts and mounting hardware for rotating equipment must be inspected at intervals not exceeding\none month, with findings logged against the equipment's maintenance record.\nRequirement 7.1 - Vibration Monitoring\nEquipment exhibiting vibration trip events shall be investigated for both mechanical causes internal to the\nequipment and external causes, including nearby construction or hot work activity, before the trip is closed out\nas resolved."
+  },
+  {
+    "doc_id": "DOC-013",
+    "filename": "Equipment_Inventory.xlsx",
+    "doc_type": "Spreadsheet",
+    "equipment_tags": "Pump-4,Compressor-2,Boiler-1,Conveyor-7,Pump-9,Compressor-5",
+    "text": "Equipment record - Equipment ID: Pump-4, Equipment Type: Feed Water Pump, Location: Process Area B, Last Serviced: 2026-05-30, Status: Operational - Flagged for Review, Next PM Due: 2026-06-30.\nEquipment record - Equipment ID: Compressor-2, Equipment Type: Instrument Air Compressor, Location: Utility Block, Last Serviced: 2026-04-12, Status: Operational, Next PM Due: 2026-07-12.\nEquipment record - Equipment ID: Boiler-1, Equipment Type: Package Steam Boiler, Location: Boiler House, Last Serviced: 2026-03-18, Status: Operational, Next PM Due: 2026-09-18.\nEquipment record - Equipment ID: Conveyor-7, Equipment Type: Raw Material Feed Conveyor, Location: Raw Material Handling Area, Last Serviced: 2026-04-15, Status: Operational - Flagged for Review, Next PM Due: 2026-07-15.\nEquipment record - Equipment ID: Pump-9, Equipment Type: Cooling Water Pump, Location: Process Area A, Last Serviced: 2026-02-10, Status: Operational, Next PM Due: 2026-08-10.\nEquipment record - Equipment ID: Compressor-5, Equipment Type: Process Gas Compressor, Location: Process Area C, Last Serviced: 2026-01-22, Status: Operational, Next PM Due: 2026-07-22."
+  },
+  {
+    "doc_id": "DOC-014",
+    "filename": "ML-CONV7-2026-SCANNED.png",
+    "doc_type": "Maintenance Log (Scanned)",
+    "equipment_tags": "Conveyor-7",
+    "text": "Maintenance Log: Conveyor-7 (Raw Material Feed\nConveyor)\n\n1g Ar Log Per\n\nEntry 1 - 20 Jan 2026\n\nTechnician: P. Desai. Belt tracking adjustment on Conveyor-7. Minor edge wear noted, within tolerance.\nGuarding inspected and confirmed intact.\n\nEntry 2 - 15 Apr 2026\n\nTechnician: P. Desai. Conveyor-7 motor overload trip during night shift. Investigation found material buildup at\nthe transfer chute causing increased load. Chute cleared, motor reset. Second such trip this quarter during\nnight shift operation \u2014 recommend review of night shift loading practices."
+  }
+]

@@ -1,0 +1,247 @@
+{
+  "DOC-001": {
+    "filename": "ML-PUMP4-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "entities": {
+      "equipment": [
+        "Pump-4"
+      ],
+      "dates": [
+        "Apr",
+        "Feb",
+        "Jan",
+        "Mar",
+        "May"
+      ],
+      "people": [
+        "A. Iyer",
+        "R. Verma"
+      ],
+      "doc_references": [
+        "HWP-0442",
+        "ML-PUMP4-2026"
+      ]
+    }
+  },
+  "DOC-002": {
+    "filename": "ML-COMP2-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "entities": {
+      "equipment": [
+        "Boiler-1",
+        "Compressor-2"
+      ],
+      "dates": [
+        "Apr",
+        "Feb",
+        "Jan"
+      ],
+      "people": [
+        "S. Nair",
+        "V. Rao"
+      ],
+      "doc_references": [
+        "ML-COMP2-2026"
+      ]
+    }
+  },
+  "DOC-003": {
+    "filename": "ML-BOILER1-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "entities": {
+      "equipment": [
+        "Boiler-1",
+        "Compressor-2"
+      ],
+      "dates": [
+        "Jan",
+        "Mar",
+        "May"
+      ],
+      "people": [
+        "M. Khan"
+      ],
+      "doc_references": [
+        "CSE-0117",
+        "ML-BOILER1-2026"
+      ]
+    }
+  },
+  "DOC-004": {
+    "filename": "ML-CONV7-2026.pdf",
+    "doc_type": "Maintenance Log",
+    "entities": {
+      "equipment": [
+        "Conveyor-7"
+      ],
+      "dates": [
+        "Apr",
+        "Jan"
+      ],
+      "people": [
+        "P. Desai"
+      ],
+      "doc_references": [
+        "ML-CONV7-2026"
+      ]
+    }
+  },
+  "DOC-005": {
+    "filename": "SOP-CSE-001.pdf",
+    "doc_type": "SOP",
+    "entities": {
+      "equipment": [
+        "Boiler-1"
+      ],
+      "dates": [],
+      "people": [],
+      "doc_references": [
+        "SOP-CSE-001"
+      ]
+    }
+  },
+  "DOC-006": {
+    "filename": "SOP-HWP-002.pdf",
+    "doc_type": "SOP",
+    "entities": {
+      "equipment": [],
+      "dates": [],
+      "people": [],
+      "doc_references": [
+        "SOP-HWP-002"
+      ]
+    }
+  },
+  "DOC-007": {
+    "filename": "SOP-PMP-003.pdf",
+    "doc_type": "SOP",
+    "entities": {
+      "equipment": [
+        "Pump-4"
+      ],
+      "dates": [],
+      "people": [],
+      "doc_references": [
+        "SOP-PMP-003"
+      ]
+    }
+  },
+  "DOC-008": {
+    "filename": "IR-PUMP4-Q1-2026.pdf",
+    "doc_type": "Inspection Report",
+    "entities": {
+      "equipment": [
+        "Pump-4"
+      ],
+      "dates": [
+        "Mar"
+      ],
+      "people": [
+        "K. Bose"
+      ],
+      "doc_references": [
+        "IR-PUMP4-Q1-2026"
+      ]
+    }
+  },
+  "DOC-009": {
+    "filename": "IR-COMP2-Q1-2026.pdf",
+    "doc_type": "Inspection Report",
+    "entities": {
+      "equipment": [
+        "Compressor-2"
+      ],
+      "dates": [
+        "Mar"
+      ],
+      "people": [
+        "K. Bose"
+      ],
+      "doc_references": [
+        "IR-COMP2-Q1-2026"
+      ]
+    }
+  },
+  "DOC-010": {
+    "filename": "IR-BOILER1-Q1-2026.pdf",
+    "doc_type": "Inspection Report",
+    "entities": {
+      "equipment": [
+        "Boiler-1",
+        "Compressor-2"
+      ],
+      "dates": [
+        "Apr"
+      ],
+      "people": [
+        "K. Bose"
+      ],
+      "doc_references": [
+        "IR-BOILER1-Q1-2026"
+      ]
+    }
+  },
+  "DOC-011": {
+    "filename": "PSS-104-Confined-Space.pdf",
+    "doc_type": "Regulation/Standard",
+    "entities": {
+      "equipment": [
+        "Boiler-1"
+      ],
+      "dates": [],
+      "people": [],
+      "doc_references": [
+        "PSS-104"
+      ]
+    }
+  },
+  "DOC-012": {
+    "filename": "PSS-211-Rotating-Equipment.pdf",
+    "doc_type": "Regulation/Standard",
+    "entities": {
+      "equipment": [
+        "Compressor-2",
+        "Pump-4"
+      ],
+      "dates": [],
+      "people": [],
+      "doc_references": [
+        "PSS-211"
+      ]
+    }
+  },
+  "DOC-013": {
+    "filename": "Equipment_Inventory.xlsx",
+    "doc_type": "Spreadsheet",
+    "entities": {
+      "equipment": [
+        "Boiler-1",
+        "Compressor-2",
+        "Compressor-5",
+        "Conveyor-7",
+        "Pump-4",
+        "Pump-9"
+      ],
+      "dates": [],
+      "people": [],
+      "doc_references": []
+    }
+  },
+  "DOC-014": {
+    "filename": "ML-CONV7-2026-SCANNED.png",
+    "doc_type": "Maintenance Log (Scanned)",
+    "entities": {
+      "equipment": [
+        "Conveyor-7"
+      ],
+      "dates": [
+        "Apr",
+        "Jan"
+      ],
+      "people": [
+        "P. Desai"
+      ],
+      "doc_references": []
+    }
+  }
+}

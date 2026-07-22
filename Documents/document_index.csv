@@ -1,0 +1,15 @@
+doc_id,filename,folder_path,doc_type,format,equipment_tags,upload_date
+DOC-001,ML-PUMP4-2026.pdf,maintenance_logs/,Maintenance Log,pdf,Pump-4,2026-07-01
+DOC-002,ML-COMP2-2026.pdf,maintenance_logs/,Maintenance Log,pdf,Compressor-2,2026-07-01
+DOC-003,ML-BOILER1-2026.pdf,maintenance_logs/,Maintenance Log,pdf,Boiler-1,2026-07-01
+DOC-004,ML-CONV7-2026.pdf,maintenance_logs/,Maintenance Log,pdf,Conveyor-7,2026-07-01
+DOC-005,SOP-CSE-001.pdf,sops/,SOP,pdf,Boiler-1,2026-07-01
+DOC-006,SOP-HWP-002.pdf,sops/,SOP,pdf,Pump-4,2026-07-01
+DOC-007,SOP-PMP-003.pdf,sops/,SOP,pdf,Pump-4,2026-07-01
+DOC-008,IR-PUMP4-Q1-2026.pdf,inspection_reports/,Inspection Report,pdf,Pump-4,2026-07-01
+DOC-009,IR-COMP2-Q1-2026.pdf,inspection_reports/,Inspection Report,pdf,Compressor-2,2026-07-01
+DOC-010,IR-BOILER1-Q1-2026.pdf,inspection_reports/,Inspection Report,pdf,Boiler-1,2026-07-01
+DOC-011,PSS-104-Confined-Space.pdf,regulations/,Regulation/Standard,pdf,Boiler-1,2026-07-01
+DOC-012,PSS-211-Rotating-Equipment.pdf,regulations/,Regulation/Standard,pdf,"Pump-4,Compressor-2",2026-07-01
+DOC-013,Equipment_Inventory.xlsx,spreadsheets/,Spreadsheet,xlsx,"Pump-4,Compressor-2,Boiler-1,Conveyor-7,Pump-9,Compressor-5",2026-07-01
+DOC-014,ML-CONV7-2026-SCANNED.png,scanned/,Maintenance Log (Scanned),png,Conveyor-7,2026-07-01

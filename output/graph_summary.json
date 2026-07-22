@@ -1,0 +1,36 @@
+{
+  "Pump-4": [
+    "DOC-001",
+    "DOC-007",
+    "DOC-008",
+    "DOC-012",
+    "DOC-013"
+  ],
+  "Boiler-1": [
+    "DOC-002",
+    "DOC-003",
+    "DOC-005",
+    "DOC-010",
+    "DOC-011",
+    "DOC-013"
+  ],
+  "Compressor-2": [
+    "DOC-002",
+    "DOC-003",
+    "DOC-009",
+    "DOC-010",
+    "DOC-012",
+    "DOC-013"
+  ],
+  "Conveyor-7": [
+    "DOC-004",
+    "DOC-013",
+    "DOC-014"
+  ],
+  "Compressor-5": [
+    "DOC-013"
+  ],
+  "Pump-9": [
+    "DOC-013"
+  ]
+}
